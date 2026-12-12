@@ -1,0 +1,1 @@
+package de.softoutlet.hr.model; public enum EmployeeStatus { AKTIV, INAKTIV, URLAUB }

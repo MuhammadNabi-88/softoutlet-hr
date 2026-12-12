@@ -1,0 +1,1 @@
+package de.softoutlet.hr;import org.junit.jupiter.api.Test;import org.springframework.boot.test.context.SpringBootTest;@SpringBootTest class SoftOutletApplicationTests{@Test void contextLoads(){}}
